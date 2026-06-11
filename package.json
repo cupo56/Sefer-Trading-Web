@@ -1,0 +1,21 @@
+{
+  "name": "sefer-trading-webpage",
+  "version": "1.0.0",
+  "description": "Webseite der Handelsagentur Adis Sefer – Parfum & Kosmetik",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/"
+  },
+  "private": true,
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "nodemailer": "^8.0.11"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  }
+}
