@@ -627,7 +627,7 @@ git commit -m "feat: DE/EN-Wörterbuch für alle Seitentexte"
     <h2 data-i18n="prod_title"></h2>
     <div class="product-grid">
       <div class="product-card">
-        <img src="/img/parfum.jpg" alt="Parfum" loading="lazy">
+        <img src="/img/parfum.jpg" alt="Parfumflakon" loading="lazy">
         <h3 data-i18n="prod_parfum_title"></h3>
         <p data-i18n="prod_parfum_text"></p>
       </div>
