@@ -42,7 +42,7 @@ Alle Befehle laufen im Projektroot `/Users/cupo/WebstormProjects/Sefer-Trading-W
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test test/"
+    "test": "node --test \"test/**/*.test.js\""
   },
   "private": true
 }
