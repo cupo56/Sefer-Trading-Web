@@ -59,5 +59,16 @@ export function createApp({ sendMail, rateLimitMax = 5 }) {
     }
   });
 
+  // Body-Parser-Fehler (kaputtes JSON, zu großer Body) im JSON-Vertrag beantworten
+  app.use((err, req, res, next) => {
+    if (err.type === 'entity.parse.failed') {
+      return res.status(400).json({ ok: false, error: 'validation' });
+    }
+    if (err.type === 'entity.too.large') {
+      return res.status(413).json({ ok: false, error: 'too_large' });
+    }
+    next(err);
+  });
+
   return app;
 }

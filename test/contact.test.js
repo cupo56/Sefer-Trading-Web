@@ -86,3 +86,24 @@ test('begrenzt Anfragen pro Minute (429 nach Überschreitung)', async () => {
   const res = await request(app).post('/api/contact').send(validBody());
   assert.equal(res.status, 429);
 });
+
+test('antwortet auf fehlerhaftes JSON mit 400 im JSON-Format', async () => {
+  const { app, calls } = appWithSpy();
+  const res = await request(app)
+    .post('/api/contact')
+    .set('Content-Type', 'application/json')
+    .send('{kein json');
+  assert.equal(res.status, 400);
+  assert.deepEqual(res.body, { ok: false, error: 'validation' });
+  assert.equal(calls.length, 0);
+});
+
+test('antwortet auf zu großen Body mit 413 im JSON-Format', async () => {
+  const { app, calls } = appWithSpy();
+  const res = await request(app)
+    .post('/api/contact')
+    .send({ ...validBody(), message: 'x'.repeat(200_000) });
+  assert.equal(res.status, 413);
+  assert.deepEqual(res.body, { ok: false, error: 'too_large' });
+  assert.equal(calls.length, 0);
+});
