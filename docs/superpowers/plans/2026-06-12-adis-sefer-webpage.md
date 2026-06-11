@@ -369,12 +369,17 @@ Die URLs wurden am 2026-06-12 verifiziert (HTTP 200, Motive geprüft, keine erke
 
 ```bash
 mkdir -p public/img
-curl -sL "https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=1600&q=80&fm=jpg" -o public/img/hero.jpg
-curl -sL "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=900&q=80&fm=jpg" -o public/img/parfum.jpg
+curl -sL "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=1600&q=80&fm=jpg" -o public/img/hero.jpg
+curl -sL "https://images.unsplash.com/photo-1474112704314-8162b7749a90?w=900&q=80&fm=jpg" -o public/img/parfum.jpg
 curl -sL "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&q=80&fm=jpg" -o public/img/makeup.jpg
-curl -sL "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900&q=80&fm=jpg" -o public/img/pflege.jpg
+curl -sL "https://images.unsplash.com/photo-1505944270255-72b8c68c6a70?w=900&q=80&fm=jpg" -o public/img/pflege.jpg
 curl -sL "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900&q=80&fm=jpg" -o public/img/naegel.jpg
 ```
+
+(Korrigiert nach Review: Die ursprünglichen Hero-/Pflege-Motive zeigten bei voller
+Auflösung lesbare Fremdmarken (Lancôme/Dior/JPG bzw. „MENDER CBD") und wurden durch
+in voller Auflösung verifizierte markenfreie Motive ersetzt: goldener Flakon ohne
+Label (Hero), Magnolie auf Schwarz (Parfum), Spa-Motiv (Pflege).)
 
 - [ ] **Step 2: Verifizieren**
 
