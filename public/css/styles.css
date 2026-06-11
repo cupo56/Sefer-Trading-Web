@@ -1,0 +1,285 @@
+/* Adis Sefer — Stil B: weiß, schwarze fette Typografie, hellgraue Akzente */
+
+:root {
+  --black: #0d0d0d;
+  --white: #ffffff;
+  --gray-bg: #f2f2f2;
+  --gray-text: #8a8a8a;
+  --gray-line: #e2e2e2;
+  --max-width: 1100px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* fixierter Header */
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+img { display: block; max-width: 100%; }
+
+/* Fotos in Graustufen halten den monochromen Look — Filterzeile entfernen,
+   sobald eigene, farblich passende Fotos eingesetzt werden. */
+.hero-image img, .product-card img { filter: grayscale(1); }
+
+h1, h2, h3 { font-weight: 800; line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); margin-bottom: 0.5em; }
+h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
+
+.muted { color: var(--gray-text); }
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--gray-text);
+  margin-bottom: 0.6em;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 5vw;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--gray-line);
+}
+
+.wordmark {
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-decoration: none;
+  color: var(--black);
+}
+
+.main-nav { display: flex; gap: 1.5rem; }
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--black);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover { color: var(--gray-text); }
+
+.lang-switch { display: flex; align-items: center; gap: 0.4rem; color: var(--gray-line); }
+
+.lang-btn {
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gray-text);
+  cursor: pointer;
+  padding: 0.2rem 0.3rem;
+}
+
+.lang-btn.active { color: var(--black); text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 9.5rem 5vw 5rem;
+}
+
+.hero-sub { color: var(--gray-text); margin: 1.2rem 0 2rem; max-width: 34rem; }
+
+.hero-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  border: none;
+  border-radius: 4px;
+  padding: 0.85rem 1.8rem;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary { background: var(--black); color: var(--white); }
+.btn-primary:hover { background: #333; }
+.btn-primary:disabled { background: var(--gray-text); cursor: wait; }
+
+/* ---------- Sektionen ---------- */
+
+.section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 4.5rem 5vw;
+}
+
+.section-gray {
+  max-width: none;
+  background: var(--gray-bg);
+}
+
+.section-gray > * { max-width: var(--max-width); margin-left: auto; margin-right: auto; }
+.section-gray > h2, .section-gray > .label, .section-gray > .product-hint { padding: 0; }
+
+.section-text { color: var(--gray-text); max-width: 44rem; margin-bottom: 2.5rem; }
+
+/* ---------- Über uns ---------- */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
+
+.feature-card {
+  background: var(--gray-bg);
+  border-radius: 8px;
+  padding: 1.6rem;
+}
+
+.feature-card p { color: var(--gray-text); font-size: 0.95rem; }
+
+/* ---------- Sortiment ---------- */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--gray-line);
+}
+
+.product-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.product-card h3 { padding: 1rem 1.2rem 0; }
+.product-card p { padding: 0 1.2rem 1.2rem; color: var(--gray-text); font-size: 0.95rem; }
+
+.product-hint { margin-top: 2rem; font-weight: 600; }
+
+/* ---------- Kontakt ---------- */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.field { display: flex; flex-direction: column; margin-bottom: 1.1rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.field label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.field input, .field select, .field textarea {
+  font: inherit;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--gray-line);
+  border-radius: 4px;
+  background: var(--white);
+}
+
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: 2px solid var(--black);
+  outline-offset: -1px;
+}
+
+/* Honeypot: aus dem Sichtbereich geschoben, nicht display:none (manche Bots prüfen das) */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.consent {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  color: var(--gray-text);
+  margin: 0.4rem 0 1.4rem;
+}
+
+.consent input { margin-top: 0.25rem; }
+.consent a { color: var(--black); }
+
+.form-status { margin-top: 1rem; font-weight: 600; min-height: 1.5em; }
+.form-status.success { color: #1a7f37; }
+.form-status.error { color: #b42318; }
+
+.contact-info { background: var(--gray-bg); border-radius: 8px; padding: 1.8rem; }
+.info-block { margin-bottom: 1.5rem; }
+.info-block:last-child { margin-bottom: 0; }
+.info-block a { color: var(--black); }
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--gray-line);
+  padding: 2.5rem 5vw;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--gray-text);
+  font-size: 0.9rem;
+}
+
+.site-footer nav { display: flex; gap: 1.5rem; }
+.site-footer a { color: var(--black); text-decoration: none; font-weight: 600; }
+.site-footer a:hover { color: var(--gray-text); }
+
+/* ---------- Unterseiten (Impressum / Datenschutz) ---------- */
+
+.legal-page { max-width: 760px; margin: 0 auto; padding: 8rem 5vw 4rem; }
+.legal-page h1 { font-size: 2rem; margin-bottom: 1.5rem; }
+.legal-page h2 { font-size: 1.2rem; margin-top: 2rem; }
+.legal-page p, .legal-page li { color: #444; }
+.legal-page ul { padding-left: 1.2rem; }
+.back-link { display: inline-block; margin-bottom: 2rem; color: var(--black); font-weight: 600; text-decoration: none; }
+
+/* ---------- Responsiv ---------- */
+
+@media (max-width: 800px) {
+  .main-nav { display: none; } /* One-Pager: Scrollen ersetzt Navigation auf Mobil */
+  .hero { grid-template-columns: 1fr; padding-top: 7.5rem; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+}
