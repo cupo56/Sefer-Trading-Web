@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adis Sefer – Handelsagentur für Parfum & Kosmetik, Wien</title>
+  <meta name="description" content="Handelsagentur Adis Sefer in Wien: Parfums und Kosmetikartikel für Großhandel, Einzelhandel und Privatkunden. Jetzt anfragen.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="wordmark" href="/">ADIS&nbsp;SEFER</a>
+  <nav class="main-nav">
+    <a href="#about" data-i18n="nav_about"></a>
+    <a href="#products" data-i18n="nav_products"></a>
+    <a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Sprache / Language">
+    <button class="lang-btn" data-set-lang="de" type="button">DE</button>
+    <span aria-hidden="true">|</span>
+    <button class="lang-btn" data-set-lang="en" type="button">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>
+        <span data-i18n="hero_title_1"></span><br>
+        <span class="muted" data-i18n="hero_title_2"></span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero_sub"></p>
+      <a class="btn btn-primary" href="#contact" data-i18n="hero_cta"></a>
+    </div>
+    <div class="hero-image">
+      <img src="/img/hero.jpg" alt="Weiße Magnolienblüte auf schwarzem Hintergrund" loading="eager">
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <p class="label" data-i18n="about_label"></p>
+    <h2 data-i18n="about_title"></h2>
+    <p class="section-text" data-i18n="about_text"></p>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3 data-i18n="feat1_title"></h3>
+        <p data-i18n="feat1_text"></p>
+      </div>
+      <div class="feature-card">
+        <h3 data-i18n="feat2_title"></h3>
+        <p data-i18n="feat2_text"></p>
+      </div>
+      <div class="feature-card">
+        <h3 data-i18n="feat3_title"></h3>
+        <p data-i18n="feat3_text"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="section section-gray">
+    <p class="label" data-i18n="prod_label"></p>
+    <h2 data-i18n="prod_title"></h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="/img/parfum.jpg" alt="Parfumflakon" loading="lazy">
+        <h3 data-i18n="prod_parfum_title"></h3>
+        <p data-i18n="prod_parfum_text"></p>
+      </div>
+      <div class="product-card">
+        <img src="/img/makeup.jpg" alt="Make-up" loading="lazy">
+        <h3 data-i18n="prod_makeup_title"></h3>
+        <p data-i18n="prod_makeup_text"></p>
+      </div>
+      <div class="product-card">
+        <img src="/img/pflege.jpg" alt="Pflegeprodukte" loading="lazy">
+        <h3 data-i18n="prod_pflege_title"></h3>
+        <p data-i18n="prod_pflege_text"></p>
+      </div>
+      <div class="product-card">
+        <img src="/img/naegel.jpg" alt="Nagellack" loading="lazy">
+        <h3 data-i18n="prod_nagel_title"></h3>
+        <p data-i18n="prod_nagel_text"></p>
+      </div>
+    </div>
+    <p class="product-hint" data-i18n="prod_hint"></p>
+  </section>
+
+  <section id="contact" class="section">
+    <p class="label" data-i18n="contact_label"></p>
+    <h2 data-i18n="contact_title"></h2>
+    <p class="section-text" data-i18n="contact_text"></p>
+
+    <div class="contact-grid">
+      <form id="contact-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name" data-i18n="form_name"></label>
+            <input id="f-name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form_email"></label>
+            <input id="f-email" name="email" type="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-company" data-i18n="form_company"></label>
+            <input id="f-company" name="company" type="text">
+          </div>
+          <div class="field">
+            <label for="f-phone" data-i18n="form_phone"></label>
+            <input id="f-phone" name="phone" type="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-subject" data-i18n="form_subject"></label>
+          <select id="f-subject" name="subject" required>
+            <option value="B2B" data-i18n="opt_b2b"></option>
+            <option value="Privat" data-i18n="opt_b2c"></option>
+            <option value="Sonstiges" data-i18n="opt_other"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message" data-i18n="form_message"></label>
+          <textarea id="f-message" name="message" rows="6" required></textarea>
+        </div>
+
+        <!-- Honeypot: für Menschen unsichtbar, Bots füllen es aus -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="f-website">Website</label>
+          <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>
+            <span data-i18n="form_consent"></span>
+            <a href="/datenschutz.html" data-i18n="form_consent_link"></a>
+          </span>
+        </label>
+
+        <button class="btn btn-primary" type="submit" data-i18n="form_submit"></button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-info">
+        <div class="info-block">
+          <p class="label" data-i18n="addr_label"></p>
+          <p>Adis Sefer<br>Mellergasse 4<br>1230 Wien<br>Österreich / Austria</p>
+        </div>
+        <div class="info-block">
+          <p class="label" data-i18n="mail_label"></p>
+          <p><a href="mailto:office@sefer-trading.at">office@sefer-trading.at</a></p>
+        </div>
+        <div class="info-block">
+          <p class="label" data-i18n="phone_label"></p>
+          <p>[+43&nbsp;…&nbsp;Telefonnummer eintragen]</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span class="wordmark">ADIS&nbsp;SEFER</span>
+  <nav>
+    <a href="/impressum.html" data-i18n="footer_imprint"></a>
+    <a href="/datenschutz.html" data-i18n="footer_privacy"></a>
+  </nav>
+  <p>© 2026 Adis Sefer. <span data-i18n="footer_rights"></span></p>
+</footer>
+
+<script src="/js/translations.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
