@@ -90,7 +90,7 @@ window.TRANSLATIONS = {
     prod_pflege_text: 'Skin care, cleansing and body care for every need.',
     prod_nagel_title: 'Nail products',
     prod_nagel_text: 'Nail polish, care oils and accessories in a wide range of colours.',
-    prod_hint: 'Can\'t find your product? Ask us – we will source it for you.',
+    prod_hint: 'Can’t find your product? Ask us – we will source it for you.',
 
     contact_label: 'CONTACT',
     contact_title: 'Send us your inquiry',
