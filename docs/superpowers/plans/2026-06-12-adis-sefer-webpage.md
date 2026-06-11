@@ -331,7 +331,7 @@ app.listen(port, () => {
 Der Honeypot-Pfad versendet nichts — damit lässt sich der Server ohne echte SMTP-Daten prüfen:
 
 ```bash
-PORT=3100 node server.js &
+SMTP_HOST=x SMTP_USER=x SMTP_PASS=x MAIL_TO=x PORT=3100 node server.js &
 sleep 1
 curl -s -X POST http://localhost:3100/api/contact \
   -H 'Content-Type: application/json' \
@@ -737,7 +737,7 @@ git commit -m "feat: DE/EN-Wörterbuch für alle Seitentexte"
 - [ ] **Step 2: Auslieferung prüfen**
 
 ```bash
-PORT=3100 node server.js &
+SMTP_HOST=x SMTP_USER=x SMTP_PASS=x MAIL_TO=x PORT=3100 node server.js &
 sleep 1
 curl -s http://localhost:3100/ | grep -c 'data-i18n'
 kill %1
@@ -1052,7 +1052,7 @@ h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
 - [ ] **Step 2: Sichtprüfung**
 
 ```bash
-PORT=3100 node server.js &
+SMTP_HOST=x SMTP_USER=x SMTP_PASS=x MAIL_TO=x PORT=3100 node server.js &
 sleep 1
 curl -s -o /dev/null -w "%{http_code}" http://localhost:3100/css/styles.css
 kill %1
@@ -1372,7 +1372,7 @@ Lange Rechtstexte liegen als komplette Sprachblöcke (`data-lang="de"` / `data-l
 - [ ] **Step 3: Auslieferung prüfen**
 
 ```bash
-PORT=3100 node server.js &
+SMTP_HOST=x SMTP_USER=x SMTP_PASS=x MAIL_TO=x PORT=3100 node server.js &
 sleep 1
 curl -s -o /dev/null -w "impressum: %{http_code}\n" http://localhost:3100/impressum.html
 curl -s -o /dev/null -w "datenschutz: %{http_code}\n" http://localhost:3100/datenschutz.html
@@ -1457,7 +1457,7 @@ Erwartet: `pass 8`, `fail 0`.
 - [ ] **Step 3: Manuelle Abnahme im Browser**
 
 ```bash
-PORT=3100 node server.js
+SMTP_HOST=x SMTP_USER=x SMTP_PASS=x MAIL_TO=x PORT=3100 node server.js
 ```
 
 Im Browser http://localhost:3100 öffnen und prüfen:
