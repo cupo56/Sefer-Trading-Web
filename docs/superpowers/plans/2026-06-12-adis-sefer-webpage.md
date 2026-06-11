@@ -369,8 +369,8 @@ Die URLs wurden am 2026-06-12 verifiziert (HTTP 200, Motive geprüft, keine erke
 
 ```bash
 mkdir -p public/img
-curl -sL "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=1600&q=80&fm=jpg" -o public/img/hero.jpg
-curl -sL "https://images.unsplash.com/photo-1474112704314-8162b7749a90?w=900&q=80&fm=jpg" -o public/img/parfum.jpg
+curl -sL "https://images.unsplash.com/photo-1474112704314-8162b7749a90?w=1600&q=80&fm=jpg" -o public/img/hero.jpg
+curl -sL "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=900&q=80&fm=jpg" -o public/img/parfum.jpg
 curl -sL "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&q=80&fm=jpg" -o public/img/makeup.jpg
 curl -sL "https://images.unsplash.com/photo-1505944270255-72b8c68c6a70?w=900&q=80&fm=jpg" -o public/img/pflege.jpg
 curl -sL "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900&q=80&fm=jpg" -o public/img/naegel.jpg
@@ -379,7 +379,9 @@ curl -sL "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900&q=8
 (Korrigiert nach Review: Die ursprünglichen Hero-/Pflege-Motive zeigten bei voller
 Auflösung lesbare Fremdmarken (Lancôme/Dior/JPG bzw. „MENDER CBD") und wurden durch
 in voller Auflösung verifizierte markenfreie Motive ersetzt: goldener Flakon ohne
-Label (Hero), Magnolie auf Schwarz (Parfum), Spa-Motiv (Pflege).)
+Label (Parfum-Karte), Magnolie auf Schwarz (Hero), Spa-Motiv (Pflege). Die Magnolie
+liegt bewusst auf dem prominenten Hero-Platz: ein Flakon ohne Label kann über die
+Silhouette trotzdem an eine Luxusmarke erinnern, eine Blüte nicht.)
 
 - [ ] **Step 2: Verifizieren**
 
@@ -596,7 +598,7 @@ git commit -m "feat: DE/EN-Wörterbuch für alle Seitentexte"
       <a class="btn btn-primary" href="#contact" data-i18n="hero_cta"></a>
     </div>
     <div class="hero-image">
-      <img src="/img/hero.jpg" alt="Parfumflakons" loading="eager">
+      <img src="/img/hero.jpg" alt="Weiße Magnolienblüte auf schwarzem Hintergrund" loading="eager">
     </div>
   </section>
 
