@@ -19,6 +19,8 @@ window.TRANSLATIONS = {
     feat2_text: 'Konditionen für Geschäftskunden, persönliche Beratung für Endkunden.',
     feat3_title: 'Sitz in Wien',
     feat3_text: 'Kurze Wege, schnelle Antworten und verlässliche Abwicklung in ganz Europa.',
+    person_role: 'Inhaber & Handelsagent',
+    person_text: 'Ich bin Ihr direkter Ansprechpartner – vom ersten Angebot bis zur Lieferung. [Persönliche Vorstellung ergänzen: seit wann im Handel, Schwerpunkte.]',
 
     prod_label: 'SORTIMENT',
     prod_title: 'Was wir handeln',
@@ -86,6 +88,8 @@ window.TRANSLATIONS = {
     feat2_text: 'Trade terms for business clients, personal advice for end customers.',
     feat3_title: 'Based in Vienna',
     feat3_text: 'Short distances, quick answers and reliable handling across Europe.',
+    person_role: 'Owner & trading agent',
+    person_text: 'I am your direct contact – from the first quote through to delivery. [Add personal introduction: years in the trade, focus areas.]',
 
     prod_label: 'PRODUCTS',
     prod_title: 'What we trade',

@@ -151,6 +151,17 @@ h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
 
 /* ---------- Über uns ---------- */
 
+.person {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.person img { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; }
+.person-role { color: var(--gray-text); font-size: 0.9rem; margin-bottom: 0.4em; }
+.person-text { max-width: 34rem; }
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
