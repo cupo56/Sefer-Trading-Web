@@ -40,6 +40,22 @@
 
   applyLanguage(currentLang());
 
+  // ---------- Karte: Google Maps erst nach aktiver Zustimmung laden (DSGVO) ----------
+
+  const mapButton = document.getElementById('map-load');
+  if (mapButton) {
+    mapButton.addEventListener('click', () => {
+      const container = document.getElementById('map-container');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.google.com/maps?q=Mellergasse+4,+1230+Wien&output=embed';
+      iframe.title = 'Google Maps: Mellergasse 4, 1230 Wien';
+      iframe.allowFullscreen = true;
+      container.classList.remove('map-placeholder');
+      container.classList.add('map-loaded');
+      container.replaceChildren(iframe);
+    });
+  }
+
   // ---------- Kontaktformular ----------
 
   const form = document.getElementById('contact-form');

@@ -41,6 +41,10 @@ window.TRANSLATIONS = {
     wa_text: 'Nachricht schreiben',
     wa_prefill: 'Guten Tag, ich interessiere mich für Ihr Sortiment und bitte um Kontaktaufnahme.',
     form_response_time: 'Wir antworten in der Regel innerhalb von 24 Stunden.',
+    map_label: 'Anfahrt',
+    map_load: 'Karte laden',
+    map_hint: 'Beim Laden der Karte werden Daten an Google übertragen.',
+    map_route: 'Route in Google Maps planen →',
 
     form_name: 'Name *',
     form_email: 'E-Mail *',
@@ -104,6 +108,10 @@ window.TRANSLATIONS = {
     wa_text: 'Send a message',
     wa_prefill: 'Hello, I am interested in your product range. Please get in touch.',
     form_response_time: 'We usually reply within 24 hours.',
+    map_label: 'Directions',
+    map_load: 'Load map',
+    map_hint: 'Loading the map transmits data to Google.',
+    map_route: 'Plan route in Google Maps →',
 
     form_name: 'Name *',
     form_email: 'Email *',
