@@ -1,0 +1,25 @@
+<?php
+/**
+ * Mail-Konfiguration – liegt AUSSERHALB von public/ und ist somit
+ * nicht direkt über den Browser erreichbar.
+ *
+ * Anleitung:
+ * 1. Diese Datei nach config.php kopieren (ohne .example).
+ * 2. Die echten SMTP-Zugangsdaten eintragen.
+ * 3. config.php NIEMALS committen oder öffentlich zugänglich machen.
+ *
+ * World4You SMTP-Daten findest du im Plesk-Panel unter:
+ *   E-Mail → E-Mail-Adresse → Einstellungen (oder beim Erstellen der Adresse).
+ *   Typisch:  Host = mail.sefer-trading.at
+ *             Port = 587 (STARTTLS) oder 465 (SSL)
+ */
+
+return [
+    'SMTP_HOST'   => 'mail.sefer-trading.at',   // World4You Mailserver
+    'SMTP_PORT'   => '587',                      // 587 (STARTTLS) oder 465 (SSL)
+    'SMTP_SECURE' => 'false',                    // 'true' für Port 465 (SSL), 'false' für 587 (STARTTLS)
+    'SMTP_USER'   => 'office@sefer-trading.at',
+    'SMTP_PASS'   => 'hier-das-echte-passwort',
+    'MAIL_FROM'   => 'office@sefer-trading.at',
+    'MAIL_TO'     => 'office@sefer-trading.at',
+];

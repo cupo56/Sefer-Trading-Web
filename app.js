@@ -19,7 +19,9 @@ export function createApp({ sendMail, rateLimitMax = 5 }) {
     message: { ok: false, error: 'rate_limit' },
   });
 
-  app.post('/api/contact', limiter, async (req, res) => {
+  // '/api/contact.php' ist der Pfad, den das Frontend für die PHP-Variante (World4You-Hosting)
+  // anspricht; lokal/im Test bedient derselbe Handler beide Pfade.
+  app.post(['/api/contact', '/api/contact.php'], limiter, async (req, res) => {
     const { name, email, company, phone, subject, message, consent, website } = req.body ?? {};
 
     // Honeypot: Bots füllen das unsichtbare Feld — nach außen wie Erfolg antworten

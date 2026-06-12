@@ -72,6 +72,14 @@ test('versendet gültige Anfrage mit Reply-To des Absenders und allen Feldern', 
   assert.match(calls[0].text, /Bitte um ein Angebot/);
 });
 
+test('bedient auch /api/contact.php (Pfad des PHP-Frontends)', async () => {
+  const { app, calls } = appWithSpy();
+  const res = await request(app).post('/api/contact.php').send(validBody());
+  assert.equal(res.status, 200);
+  assert.deepEqual(res.body, { ok: true });
+  assert.equal(calls.length, 1);
+});
+
 test('antwortet 500, wenn der Mailversand fehlschlägt', async () => {
   const app = createApp({ sendMail: async () => { throw new Error('SMTP down'); } });
   const res = await request(app).post('/api/contact').send(validBody());
