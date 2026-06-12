@@ -198,6 +198,24 @@ h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
 
 .product-hint { margin-top: 2rem; font-weight: 600; }
 
+/* ---------- Referenzen ---------- */
+
+.ref-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
+
+.ref-list li {
+  background: var(--gray-bg);
+  border-radius: 8px;
+  padding: 1.6rem;
+}
+
+.ref-name { font-weight: 700; margin-bottom: 0.4em; }
+.ref-quote { color: var(--gray-text); font-size: 0.95rem; }
+
 /* ---------- Kontakt ---------- */
 
 .contact-grid {

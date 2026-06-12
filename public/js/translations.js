@@ -34,6 +34,16 @@ window.TRANSLATIONS = {
     prod_nagel_text: 'Nagellack, Pflegeöle und Zubehör in großer Farbauswahl.',
     prod_hint: 'Ihr Produkt ist nicht dabei? Fragen Sie uns – wir finden es für Sie.',
 
+    ref_label: 'REFERENZEN',
+    ref_title: 'Händler und Partner, die uns vertrauen',
+    ref_text: 'Eine Auswahl unserer Geschäftspartner. Gerne stellen wir auf Anfrage den direkten Kontakt her.',
+    ref1_name: '[Firmenname Referenz 1]',
+    ref1_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
+    ref2_name: '[Firmenname Referenz 2]',
+    ref2_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
+    ref3_name: '[Firmenname Referenz 3]',
+    ref3_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
+
     contact_label: 'KONTAKT',
     contact_title: 'Senden Sie uns Ihre Anfrage',
     contact_text: 'Ob Großbestellung oder Einzelwunsch – wir melden uns kurzfristig zurück.',
@@ -102,6 +112,16 @@ window.TRANSLATIONS = {
     prod_nagel_title: 'Nail products',
     prod_nagel_text: 'Nail polish, care oils and accessories in a wide range of colours.',
     prod_hint: 'Can’t find your product? Ask us – we will source it for you.',
+
+    ref_label: 'REFERENCES',
+    ref_title: 'Retailers and partners who trust us',
+    ref_text: 'A selection of our business partners. We are happy to arrange direct contact on request.',
+    ref1_name: '[Company name reference 1]',
+    ref1_quote: 'Working together since [year]. [Add short quote.]',
+    ref2_name: '[Company name reference 2]',
+    ref2_quote: 'Working together since [year]. [Add short quote.]',
+    ref3_name: '[Company name reference 3]',
+    ref3_quote: 'Working together since [year]. [Add short quote.]',
 
     contact_label: 'CONTACT',
     contact_title: 'Send us your inquiry',
