@@ -242,6 +242,7 @@ h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
 .form-status { margin-top: 1rem; font-weight: 600; min-height: 1.5em; }
 .form-status.success { color: #1a7f37; }
 .form-status.error { color: #b42318; }
+.response-time { font-size: 0.85rem; color: var(--gray-text); }
 
 .contact-info { background: var(--gray-bg); border-radius: 8px; padding: 1.8rem; }
 .info-block { margin-bottom: 1.5rem; }

@@ -27,6 +27,11 @@
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.setLang === lang);
     });
+
+    const wa = document.getElementById('whatsapp-link');
+    if (wa) {
+      wa.href = 'https://wa.me/4369911970865?text=' + encodeURIComponent(t('wa_prefill'));
+    }
   }
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {

@@ -38,6 +38,9 @@ window.TRANSLATIONS = {
     addr_label: 'Adresse',
     mail_label: 'E-Mail',
     phone_label: 'Telefon',
+    wa_text: 'Nachricht schreiben',
+    wa_prefill: 'Guten Tag, ich interessiere mich für Ihr Sortiment und bitte um Kontaktaufnahme.',
+    form_response_time: 'Wir antworten in der Regel innerhalb von 24 Stunden.',
 
     form_name: 'Name *',
     form_email: 'E-Mail *',
@@ -98,6 +101,9 @@ window.TRANSLATIONS = {
     addr_label: 'Address',
     mail_label: 'Email',
     phone_label: 'Phone',
+    wa_text: 'Send a message',
+    wa_prefill: 'Hello, I am interested in your product range. Please get in touch.',
+    form_response_time: 'We usually reply within 24 hours.',
 
     form_name: 'Name *',
     form_email: 'Email *',
