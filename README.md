@@ -42,7 +42,6 @@ npm test
 
 - Telefonnummer: `public/index.html` (Kontakt) und `public/impressum.html`
 - GISA-Zahl und ggf. UID: `public/impressum.html`
-- Hosting-Anbieter: `public/datenschutz.html` (Server-Logdaten)
 - Fotos in `public/img/` bei Bedarf durch eigene ersetzen (gleiche Dateinamen);
   Graustufen-Filter bei Bedarf in `public/css/styles.css` entfernen (Suche: `grayscale`)
 - Impressum/Datenschutz rechtlich prüfen lassen (Texte sind Vorlagen, keine Rechtsberatung)
