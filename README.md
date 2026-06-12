@@ -46,6 +46,19 @@ npm test
 - Fotos in `public/img/` bei Bedarf durch eigene ersetzen (gleiche Dateinamen);
   Graustufen-Filter bei Bedarf in `public/css/styles.css` entfernen (Suche: `grayscale`)
 - Impressum/Datenschutz rechtlich prüfen lassen (Texte sind Vorlagen, keine Rechtsberatung)
+- Foto von Adis: `public/img/adis-placeholder.svg` durch echtes Porträt ersetzen
+  (`src` in `public/index.html` anpassen, Suche: `adis-placeholder`)
+- Vorstellungstext vervollständigen: Platzhalter in `public/js/translations.js`
+  (Suche: `person_text`, DE und EN)
+- Referenzen eintragen: Platzhalter `ref1_name` bis `ref3_quote` in
+  `public/js/translations.js` mit echten Kunden füllen (DE und EN) —
+  vorher Einverständnis der genannten Firmen einholen
+- Domain prüfen: Canonical, Open Graph, JSON-LD, `sitemap.xml` und `robots.txt`
+  nehmen `https://sefer-trading.at` an — bei anderer Domain überall ersetzen
+- Geo-Koordinaten im JSON-LD (`public/index.html`) mit Google Maps abgleichen
+  (Rechtsklick auf die Adresse → Koordinaten kopieren)
+- Google Business Profile anlegen (https://business.google.com) — Name, Adresse
+  und Telefonnummer exakt wie auf der Webseite (wichtig für lokale Suche)
 
 ## Deployment
 
