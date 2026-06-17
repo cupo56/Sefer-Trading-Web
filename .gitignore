@@ -3,3 +3,4 @@ node_modules/
 .idea/
 .superpowers/
 config.php
+.vercel
