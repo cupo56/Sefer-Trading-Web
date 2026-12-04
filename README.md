@@ -1,7 +1,7 @@
 # Adis Sefer – Webseite
 
 Zweisprachiger One-Pager (DE/EN) der Handelsagentur Adis Sefer (Parfum & Kosmetik, Wien)
-mit Kontaktformular. Anfragen gehen per E-Mail an office@sefer-trading.at.
+mit Kontaktformular. Anfragen gehen per E-Mail an office@sefer-trading.com.
 
 ## Lokal starten
 
@@ -35,7 +35,7 @@ npm test
 | SMTP_SECURE | `true` bei Port 465, sonst `false` |
 | SMTP_USER / SMTP_PASS | Zugangsdaten des Postfachs |
 | MAIL_FROM | Absenderadresse (meist = SMTP_USER) |
-| MAIL_TO | Empfänger der Anfragen (office@sefer-trading.at) |
+| MAIL_TO | Empfänger der Anfragen (office@sefer-trading.com) |
 | PORT | HTTP-Port des Servers |
 
 ## Vor dem Livegang ausfüllen
@@ -45,15 +45,8 @@ npm test
 - Fotos in `public/img/` bei Bedarf durch eigene ersetzen (gleiche Dateinamen);
   Graustufen-Filter bei Bedarf in `public/css/styles.css` entfernen (Suche: `grayscale`)
 - Impressum/Datenschutz rechtlich prüfen lassen (Texte sind Vorlagen, keine Rechtsberatung)
-- Foto von Adis: `public/img/adis-placeholder.svg` durch echtes Porträt ersetzen
-  (`src` in `public/index.html` anpassen, Suche: `adis-placeholder`)
-- Vorstellungstext vervollständigen: Platzhalter in `public/js/translations.js`
-  (Suche: `person_text`, DE und EN)
-- Referenzen eintragen: Platzhalter `ref1_name` bis `ref3_quote` in
-  `public/js/translations.js` mit echten Kunden füllen (DE und EN) —
-  vorher Einverständnis der genannten Firmen einholen
 - Domain prüfen: Canonical, Open Graph, JSON-LD, `sitemap.xml` und `robots.txt`
-  nehmen `https://sefer-trading.at` an — bei anderer Domain überall ersetzen
+  nehmen `https://www.sefer-trading.com` an — bei anderer Domain überall ersetzen
 - Geo-Koordinaten im JSON-LD (`public/index.html`) mit Google Maps abgleichen
   (Rechtsklick auf die Adresse → Koordinaten kopieren)
 - Google Business Profile anlegen (https://business.google.com) — Name, Adresse

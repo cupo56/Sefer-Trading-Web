@@ -21,9 +21,21 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 // ---------- Konfiguration laden ----------
 
-$configPath = __DIR__ . '/../../config.php';
-if (!file_exists($configPath)) {
-    error_log('contact.php: config.php nicht gefunden unter ' . realpath(__DIR__ . '/../../'));
+// 1. Neben public/ (Repo-Layout, Web-Root = public/)
+// 2. In private/ im Web-Root (World4You: Web-Root = FTP-Root, Ordner per .htaccess gesperrt)
+$configCandidates = [
+    __DIR__ . '/../../config.php',
+    __DIR__ . '/../private/config.php',
+];
+$configPath = null;
+foreach ($configCandidates as $candidate) {
+    if (file_exists($candidate)) {
+        $configPath = $candidate;
+        break;
+    }
+}
+if ($configPath === null) {
+    error_log('contact.php: config.php nicht gefunden (gesucht: ' . implode(', ', $configCandidates) . ')');
     http_response_code(500);
     echo json_encode(['ok' => false, 'error' => 'server_config']);
     exit;

@@ -6,9 +6,9 @@ const fullEnv = {
   SMTP_HOST: 'smtp.example.com',
   SMTP_PORT: '587',
   SMTP_SECURE: 'false',
-  SMTP_USER: 'office@sefer-trading.at',
+  SMTP_USER: 'office@sefer-trading.com',
   SMTP_PASS: 'geheim',
-  MAIL_TO: 'office@sefer-trading.at',
+  MAIL_TO: 'office@sefer-trading.com',
 };
 
 test('createMailer akzeptiert vollständige Konfiguration', () => {

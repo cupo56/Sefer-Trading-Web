@@ -12,15 +12,13 @@ window.TRANSLATIONS = {
 
     about_label: 'ÜBER UNS',
     about_title: 'Ihr Partner im Beauty-Handel',
-    about_text: 'Adis Sefer ist eine Handelsagentur mit Sitz in Wien, spezialisiert auf Parfums und Kosmetikartikel. Wir beliefern Großhandel, Einzelhandel und Drogerien – und sind ebenso erster Ansprechpartner für Privatkunden mit besonderen Wünschen.',
+    about_text: 'Wir sind eine Handelsagentur für Parfums und Kosmetik.',
     feat1_title: 'Breites Sortiment',
     feat1_text: 'Von Düften über Make-up und Pflege bis zu Nagelprodukten – alles aus einer Hand.',
     feat2_title: 'B2B & Privat',
     feat2_text: 'Konditionen für Geschäftskunden, persönliche Beratung für Endkunden.',
     feat3_title: 'Sitz in Wien',
     feat3_text: 'Kurze Wege, schnelle Antworten und verlässliche Abwicklung in ganz Europa.',
-    person_role: 'Inhaber & Handelsagent',
-    person_text: 'Ich bin Ihr direkter Ansprechpartner – vom ersten Angebot bis zur Lieferung. [Persönliche Vorstellung ergänzen: seit wann im Handel, Schwerpunkte.]',
 
     prod_label: 'SORTIMENT',
     prod_title: 'Was wir handeln',
@@ -34,15 +32,6 @@ window.TRANSLATIONS = {
     prod_nagel_text: 'Nagellack, Pflegeöle und Zubehör in großer Farbauswahl.',
     prod_hint: 'Ihr Produkt ist nicht dabei? Fragen Sie uns – wir finden es für Sie.',
 
-    ref_label: 'REFERENZEN',
-    ref_title: 'Händler und Partner, die uns vertrauen',
-    ref_text: 'Eine Auswahl unserer Geschäftspartner. Gerne stellen wir auf Anfrage den direkten Kontakt her.',
-    ref1_name: '[Firmenname Referenz 1]',
-    ref1_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
-    ref2_name: '[Firmenname Referenz 2]',
-    ref2_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
-    ref3_name: '[Firmenname Referenz 3]',
-    ref3_quote: 'Zusammenarbeit seit [Jahr]. [Kurzes Zitat ergänzen.]',
 
     contact_label: 'KONTAKT',
     contact_title: 'Senden Sie uns Ihre Anfrage',
@@ -72,7 +61,7 @@ window.TRANSLATIONS = {
     form_submit: 'Anfrage senden',
     form_sending: 'Wird gesendet…',
     form_success: 'Vielen Dank! Ihre Anfrage wurde versendet – wir melden uns kurzfristig.',
-    form_error: 'Leider hat das nicht geklappt. Bitte schreiben Sie uns direkt an office@sefer-trading.at.',
+    form_error: 'Leider hat das nicht geklappt. Bitte schreiben Sie uns direkt an office@sefer-trading.com.',
 
     footer_imprint: 'Impressum',
     footer_privacy: 'Datenschutz',
@@ -91,15 +80,13 @@ window.TRANSLATIONS = {
 
     about_label: 'ABOUT US',
     about_title: 'Your partner in beauty trading',
-    about_text: 'Adis Sefer is a trading agency based in Vienna, specialising in perfumes and cosmetics. We supply wholesalers, retailers and drugstores – and are equally the first port of call for private customers with special requests.',
+    about_text: 'We are a trading agency for perfumes and cosmetics.',
     feat1_title: 'Wide range',
     feat1_text: 'From fragrances to make-up, skincare and nail products – all from one source.',
     feat2_title: 'B2B & private',
     feat2_text: 'Trade terms for business clients, personal advice for end customers.',
     feat3_title: 'Based in Vienna',
     feat3_text: 'Short distances, quick answers and reliable handling across Europe.',
-    person_role: 'Owner & trading agent',
-    person_text: 'I am your direct contact – from the first quote through to delivery. [Add personal introduction: years in the trade, focus areas.]',
 
     prod_label: 'PRODUCTS',
     prod_title: 'What we trade',
@@ -113,15 +100,6 @@ window.TRANSLATIONS = {
     prod_nagel_text: 'Nail polish, care oils and accessories in a wide range of colours.',
     prod_hint: 'Can’t find your product? Ask us – we will source it for you.',
 
-    ref_label: 'REFERENCES',
-    ref_title: 'Retailers and partners who trust us',
-    ref_text: 'A selection of our business partners. We are happy to arrange direct contact on request.',
-    ref1_name: '[Company name reference 1]',
-    ref1_quote: 'Working together since [year]. [Add short quote.]',
-    ref2_name: '[Company name reference 2]',
-    ref2_quote: 'Working together since [year]. [Add short quote.]',
-    ref3_name: '[Company name reference 3]',
-    ref3_quote: 'Working together since [year]. [Add short quote.]',
 
     contact_label: 'CONTACT',
     contact_title: 'Send us your inquiry',
@@ -151,7 +129,7 @@ window.TRANSLATIONS = {
     form_submit: 'Send inquiry',
     form_sending: 'Sending…',
     form_success: 'Thank you! Your inquiry has been sent – we will get back to you shortly.',
-    form_error: 'Unfortunately that did not work. Please email us directly at office@sefer-trading.at.',
+    form_error: 'Unfortunately that did not work. Please email us directly at office@sefer-trading.com.',
 
     footer_imprint: 'Imprint',
     footer_privacy: 'Privacy',

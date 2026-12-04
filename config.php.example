@@ -10,16 +10,16 @@
  *
  * World4You SMTP-Daten findest du im Plesk-Panel unter:
  *   E-Mail → E-Mail-Adresse → Einstellungen (oder beim Erstellen der Adresse).
- *   Typisch:  Host = mail.sefer-trading.at
+ *   Typisch:  Host = smtp.world4you.com
  *             Port = 587 (STARTTLS) oder 465 (SSL)
  */
 
 return [
-    'SMTP_HOST'   => 'mail.sefer-trading.at',   // World4You Mailserver
+    'SMTP_HOST'   => 'smtp.world4you.com',   // World4You SMTP-Server
     'SMTP_PORT'   => '587',                      // 587 (STARTTLS) oder 465 (SSL)
     'SMTP_SECURE' => 'false',                    // 'true' für Port 465 (SSL), 'false' für 587 (STARTTLS)
-    'SMTP_USER'   => 'office@sefer-trading.at',
+    'SMTP_USER'   => 'office@sefer-trading.com',
     'SMTP_PASS'   => 'hier-das-echte-passwort',
-    'MAIL_FROM'   => 'office@sefer-trading.at',
-    'MAIL_TO'     => 'office@sefer-trading.at',
+    'MAIL_FROM'   => 'office@sefer-trading.com',
+    'MAIL_TO'     => 'office@sefer-trading.com',
 ];
