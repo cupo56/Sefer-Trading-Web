@@ -65,7 +65,12 @@ h3 { font-size: 1.1rem; margin-bottom: 0.3em; }
   letter-spacing: 3px;
   text-decoration: none;
   color: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
 }
+
+.wordmark-logo { width: 44px; height: 44px; }
 
 .main-nav { display: flex; gap: 1.5rem; }
 
